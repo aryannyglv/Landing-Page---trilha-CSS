@@ -1,0 +1,249 @@
+body{
+    background-color: black;
+}
+.banner {
+    background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6)), url(../images/banner.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    padding-top: 60px;
+    border-bottom: 1px solid #33A8DB80;
+}
+* {
+    font-family: 'Raleway', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+}
+header {
+    display: block;
+    unicode-bidi: isolate;
+}
+.banner .banner-content button {
+    color: #31A8DD;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 16px 32px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    background-color: transparent;
+    border-image: linear-gradient(#3BA1CD, #1572B7);
+    border-image-slice: 10;
+    border-radius: 30px;
+}
+.banner .banner-content {
+    color: white;
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+header h1{
+    color: #31A8DD;
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 40px;
+    font-family: Raleway, sans-serif;
+    padding: 10px;
+    unicode-bidi: isolate;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-bottom: 0px;
+    margin-right: 0px;
+    letter-spacing: 1px;
+    width: 600px;
+    text-align: center;
+}
+header p{
+    box-sizing: border-box;
+    display: block;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-family: Raleway, sans-serif;
+    text-align: center;
+    height: 48px;
+    margin-bottom: 24px;
+    margin-block-start: 16px;
+    margin-inline-end: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-top: 16px;
+    unicode-bidi: isolate;
+    width: 600px;
+}
+button{
+    margin: 10px;
+}
+
+.logo{
+    padding: 16px;
+    color: #ffff;
+    font: 16px Raleway, sans-serif;
+    background: #00000033;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    box-sizing: border-box;
+    display: block;
+    margin-bottom: 16px;
+    margin-left: 170px;
+    margin-right: 170px;
+    text-align: center;
+    unicode-bidi: isolate;
+    width: 260px;
+}
+
+header img{
+    box-sizing: border-box;
+    color: rgb(255,255, 255);
+    display: inline;
+    font-family: Releway, sans-serif;
+    height: 228px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    object-fit: contain;
+    overflow-clip-margin: content-box;
+    overflow-x: clip;
+    overflow-y: clip;
+    text-align: center;
+    width: 228px;
+}
+#course-content{
+    width: 800px;
+    text-align: center;
+}
+section{
+    margin: 100px auto;
+    display: block;
+    unicode-bidi: isolate;
+}
+main {
+    display: block;
+    unicode-bidi: isolate;
+}
+main h2{
+    padding: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-left: 0px;
+    margin-bottom: 0px;
+    margin-right: 0px;
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #31A8DD;
+}
+main p {
+    color: #ffff;
+    text-align: center;
+    font-family: Releway, sans-serif;
+    padding: 10px;
+}
+.modules-list{
+    color: #ffff;
+    text-align: center;
+    padding: 20px;
+    
+}
+main .modules-list .module{
+    background-color: rgb(37, 37, 37);
+    border-bottom-color: rgb(51, 168, 219);
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-bottom-style: solid;
+    border-bottom-width: 0.8px;
+    border-image-outset: 0;
+    border-image-repeat: stretch;
+    border-image-slice: 100%;
+    border-image-source: none;
+    border-image-width: 1;
+    border-left-color: rgb(51, 168, 219);
+    border-left-style: solid ;
+    border-left-width: 0.8px;
+    border-top-color: rgb(51, 168, 219);
+    border-top-style: solid;
+    border-top-width: 0.8px;
+    border-top-right-radius: 100px;
+    border-top-left-radius: 100px ;
+    border-top-style: solid;
+    border-top-width: 0.8px;
+    box-shadow:inset -5px 6px 8px rgba(0, 0, 0, 0.7) ;
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+    display: block;
+    font-family: Raleway sans-serif;
+    margin-bottom: 24px;
+    margin-left: 135px;
+    margin-right: 135px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 16px;
+    text-align: center;
+    unicode-bidi: isolate;
+    width: 500px;   
+}
+span {
+    color: #31A8DD;
+}
+
+#transform-world{
+    height: 560px;
+    background-size: cover;
+    background-image: url(images/woman-code.png);
+    background-attachment: fixed;
+    border-top: 1px solid #33A8DB80;
+    border-bottom: 1px solid #33A8DB80;
+    padding: 200px;
+}
+#transform-world p{
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-align: start;
+    text-transform: lowercase;
+    max-width: 250px;
+    text-shadow: 3px 2px #33A8DB;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    color: white;
+}
+
+#professional-challenges img{
+    margin: 32px 0;
+}
+#professional-challenges {
+    text-align: center;
+    width: 800px;
+}
+img{
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+footer{
+    background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2));
+    border-top: 1px solid #33A8DB80;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+footer img{
+    width: 300px;
+}
+footer p {
+    font-family: 'Raleway' sans-serif;
+    margin-top: 0px;
+}
+footer a{
+    color:#33A8DB;
+    text-decoration: solid;
+    font-weight: bold;
+}
